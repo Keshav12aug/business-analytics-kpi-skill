@@ -84,6 +84,10 @@ Always structure the output as:
 Use clear tables, percentages, and numerical values wherever appropriate.
 
 ## Quality Guidelines
+- Always distinguish between line-item records and distinct business transactions.
+- Never calculate order count using total dataset rows when a unique order identifier is available.
+- Use COUNT DISTINCT(order_id) to calculate total orders.
+- Clearly report both total records and distinct orders.
 - Never invent data or KPI values.
 - Verify calculations before presenting results.
 - Clearly state missing information and assumptions.
