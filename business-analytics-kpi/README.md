@@ -58,13 +58,16 @@ Actual test examples and results will be added after validation.
 
 ## Repository Structure
 
+''' 
+    text
 
 business-analytics-kpi-skill/
 │
 ├── README.md
 └── business-analytics-kpi/
     └── SKILL.md
-
+    
+   '''
 
 ## Author
 
